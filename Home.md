@@ -1,1 +1,1 @@
-Welcome to the conntroll wiki!
+Welcome to the k0s wiki!
